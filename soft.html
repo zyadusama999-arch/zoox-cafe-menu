@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dessert Menu</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="color.css">
+  <link rel="stylesheet" href="darkmood.css">
+  <link rel="stylesheet" href="mediaquires.css">
+  <style>
+    body {
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <br />
+  <div class="search-container">
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="search" placeholder="Search..." id="searchInput" />
+    </div>
+  </div>
+  <br />
+  <section class="section">
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="All Photos/water.jpg" />
+        <div class="item-info">
+          <h3 class="item-name" data-i18n="water">water</h3>
+        </div>
+        <div class="item-footer">
+          <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+          <span class="price">10 EGP</span>
+        </div>
+
+      </div>
+      <div class="menu-item">
+        <img src="All Photos/redbull.jpg" />
+        <div class="item-info">
+          <h3 class="item-name" data-i18n="redbull">redbull</h3>
+        </div>
+        <div class="item-footer">
+          <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+          <span class="price">80 EGP</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="All Photos/vcola.jpg" />
+        <div class="item-info">
+          <h3 class="item-name" data-i18n="softdrink"></h3>
+        </div>
+        <div class="item-footer">
+          <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+          <span class="price">40 EGP</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <script>
+    // Dark Mood
+
+    document.addEventListener("DOMContentLoaded", () => {
+      if (localStorage.getItem("darkMode") === "true") {
+        document.body.classList.add("dark-mode");
+      }
+
+      // Traslation 
+      const translations = {
+        en: {
+          "water": "Water",
+          "redbull": "Red Bull",
+          "softdrink": "VCola",
+          "icecream": "Ice Cream"
+        },
+        ar: {
+          "water": "مياه",
+          "redbull": "ريد بول",
+          "softdrink": "VCola",
+          "icecream": "آيس كريم"
+        }
+      };
+      const currentLang = localStorage.getItem("siteLanguage") || "en";
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (translations[currentLang][key])
+          el.textContent = translations[currentLang][key];
+      });
+
+      if (currentLang === "ar") {
+        document.documentElement.setAttribute("dir", "rtl");
+      } else {
+        document.documentElement.setAttribute("dir", "ltr");
+      }
+
+      const searchInput = document.getElementById("searchInput");
+      if (translations[currentLang]["search-placeholder"]) {
+        searchInput.placeholder =
+          translations[currentLang]["search-placeholder"];
+      }
+
+      // Search 
+
+      searchInput.addEventListener("input", () => {
+        const searchTerm = searchInput.value.toLowerCase().trim();
+        let visibleItems = [];
+
+        document.querySelectorAll(".menu-item").forEach((item) => {
+          const itemName = item
+            .querySelector(".item-name")
+            .textContent.toLowerCase();
+
+          if (itemName.includes(searchTerm) || searchTerm === "") {
+            item.classList.remove("hidden");
+            item.style.height = "";
+            visibleItems.push(item);
+          } else {
+            item.classList.add("hidden");
+            item.style.height = "0";
+          }
+        });
+
+        setTimeout(() => {
+          if (visibleItems.length === 1) {
+            visibleItems[0].scrollIntoView({
+              behavior: "smooth",
+              block: "start"
+            });
+          }
+        }, 100);
+      });
+
+    });
+
+    // Favourit Section And Button
+
+    let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+
+    function activateFavoriteButtons() {
+      document.querySelectorAll(".favorite-btn").forEach((btn) => {
+        const icon = btn.querySelector("i");
+        const itemName = btn
+          .closest(".menu-item")
+          .querySelector(".item-name")
+          .textContent.trim();
+        const isFav = favorites.find((fav) => fav.name === itemName);
+        if (isFav) {
+          btn.classList.add("active");
+          icon.classList.remove("fa-regular");
+          icon.classList.add("fa-solid");
+          icon.style.color = "red";
+        } else {
+          btn.classList.remove("active");
+          icon.classList.remove("fa-solid");
+          icon.classList.add("fa-regular");
+          icon.style.color = "initial";
+        }
+      });
+    }
+
+    activateFavoriteButtons();
+
+    function updateFavorites(itemName, itemHTML) {
+      const index = favorites.findIndex((fav) => fav.name === itemName);
+      if (index === -1) {
+        favorites.push({ name: itemName, html: itemHTML });
+      } else {
+        favorites.splice(index, 1);
+      }
+      localStorage.setItem("favorites", JSON.stringify(favorites));
+      activateFavoriteButtons();
+
+      window.parent.postMessage({ type: "favoritesUpdated", favorites }, "*");
+    }
+
+    document.querySelectorAll(".favorite-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const item = btn.closest(".menu-item");
+        const itemName = item.querySelector(".item-name").textContent.trim();
+        const itemHTML = item.outerHTML;
+        updateFavorites(itemName, itemHTML);
+      });
+    });
+  </script>
+</body>
+
+</html>

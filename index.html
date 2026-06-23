@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="color.css">
+  <link rel="stylesheet" href="darkmood.css">
+  <link rel="stylesheet" href="mediaquires.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-content" style="position: relative;">
+        <img src="All Photos/The-Logo.jpg" />
+        <div>
+          <h1 data-i18n="The-Name">ZOOX Cafe</h1>
+          <p data-i18n="The-Logo-describtion">Cafe and Bakery</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="search-container">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" placeholder="" data-i18n-placeholder="search-placeholder" id="searchInput" />
+      </div>
+    </div>
+
+    <nav class="nav-tabs">
+      <div class="nav-tab active" data-page="home" data-i18n="nav-home">Home</div>
+      <div class="nav-tab" data-page="settings" data-i18n="nav-settings">Settings</div>
+      <div class="nav-tab" data-page="favorites" data-i18n="nav-favorites">Favourites</div>
+    </nav>
+
+    <div id="mainContent">
+      <main>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="coffe-section">Coffee</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/Esperesoo.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="Espresso">Espresso (D)</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">40 (50) EGP</span>
+                <div style="display: flex; flex-direction: column;">
+                  <span class="price">40 EGP</span>
+                  <span class="price">50 EGP</span>
+                </div>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/Cortado.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="cortado">cortado</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">55 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="Drip-Coffee-Section">Drip Coffee</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/V60.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="V60">V60</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">60 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/chemex.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="chemex">chemex</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">60 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="Frappe">Frappe</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/vanillia-frappe.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="Vanilla-frappe">Vanilla frappe</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">80 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/Frappucchinoo.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="frappucchino">frappucchino</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">90 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="ice-coffe">ice-coffe</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/ice-latte.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="ice-latte">Ice Latte</h3>
+                <p style="font-size: x-small;" class="item-description" data-i18n=""></p>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">80 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/Ice0spanish-latte.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="ice-spanish-latte">ice spanish latte</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">95 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="soda">soda</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/mojito.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="mojito">mojito</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">80 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="red-cloud">Red cloud</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">80 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="fresh-juice">fresh-juice</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/mango.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="mango">mango</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">60 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/lemon.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="lemon">lemon</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">40 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="smoothie">smoothie</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/smoothiemango.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="mango">mango</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">65 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/smoothieapple.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="apple">apple</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">65 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="milk-shake">milk shake</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/milkshach-vanilla.jpg"/>
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="vanilla">vanilla</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">80 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/milkshake-strwaberry.jpg"/>
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="strawberry">strawberry</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">85 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="hot-drink">Hot-drink</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/tea.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="Tea">Tea</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">20 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/teawithmilk.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="tea-with-milk">Tea With Milk</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">40 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="soft">soft</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/water.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="water">water</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">10 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/redbull.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="redbull">redbull</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">70 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="Extra">Extra</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/boba.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="boba">boba</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">25 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/espresoo-shot.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="espreso-shot">Espreso Shot</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">35 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="bakeryandbreakfast">bakery and breakfast</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/plaincrossiant.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="plain-croissant">plain croissan</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">40 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/crossiant-chockolate.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="chockolate-crissant">chockolate crissant</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">65 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="dessrt">dessrt</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/cheese-cake.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="cheese-cake">Cheese-cake</h3>
+                <p style="font-size: x-small;" class="item-description" data-i18n=""></p>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">70 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/moltn-cake.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="moltncake">moltn cake</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">100 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="Waffle">Waffle</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/wafflechockolate.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="chocolate">chocolate</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">80 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/waffle-lotus.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="lotus">lotus</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">95 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="mini-pan-cake">Mini Pan cake</h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/minibancakechockolate.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="chockolarte">chockolarte</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">65 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/minibancakelotus.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="lotus">lotus</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">80 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="Additions"></h2>
+            <a href="#" class="see-all" data-i18n="see-all">See all</a>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="All Photos/ice-cream.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="icecream">icecream</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">20 EGP</span>
+              </div>
+
+            </div>
+            <div class="menu-item">
+              <img src="All Photos/marashimallow.jpg" />
+              <div class="item-info">
+                <h3 class="item-name" data-i18n="marshimallow">marshimallow</h3>
+              </div>
+              <div class="item-footer">
+                <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                <span class="price">20 EGP</span>
+              </div>
+
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+  </div>
+  </div>
+  <div id="iframeModal" class="iframe-modal" style="display:none;">
+    <iframe id="sectionIframe" src="" frameborder="0"></iframe>
+    <button id="closeIframe" class="close-btn" title="Close">×</button>
+  </div>
+
+  <div id="deliveryFixed" class="delivery-fixed">
+    <div class="delivery-icon">
+      <i class="fas fa-motorcycle"></i>
+    </div>
+  </div>
+
+  <!-- Delivery Form Modal -->
+  <div id="deliveryFormContainer" class="delivery-form-container">
+    <div class="delivery-form">
+      <input type="text" id="userName" placeholder="Name" />
+      <input type="text" id="userPhone" placeholder="Phone Number" />
+      <input type="text" id="userAddress" placeholder="Address" />
+
+      <div class="order-section">
+        <input type="text" id="userItem" placeholder="Item / Order" />
+        <button type="button" id="addOrderBtn">Add</button>
+      </div>
+
+      <ul id="orderList" class="order-list"></ul>
+
+      <button id="sendWhatsApp">Send to WhatsApp</button>
+      <span id="closeDeliveryForm" class="close-delivery">&times;</span>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
